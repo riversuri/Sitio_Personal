@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Pagina personal</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon" />
+</head>
+<body>
+    
+    <nav class="navega">
+       <a href="#dp">Datos Personales</a>
+       <a href="#da">Datos academicos </a>
+       <a href="#dl">Datos laborales </a>
+    </nav>  
+     <br><br>    
+    
+<!--Secciones-->
+<section id="dp" class="contenido">
+    <h1 data-aos="fade-up">Datos Personales </h1>
+    <br>
+<div class="contenedorItem" data-aos="fade-up">
+<div class="item">
+ <span class="material-symbols-outlined">
+co_present
+</span>  
+ <h4>Nombre:</h4>
+    <p>Uriel Rios Arias</p>
+</div>
+<div class="item">
+<span class="material-symbols-outlined">
+cake
+</span>
+<h4>Fecha de nacimiento:</h4>
+<p>16/12/2025</p>
+</div>
+<div class="item">
+   <span class="material-symbols-outlined">
+phone_enabled
+</span>
+    <h4>Télefono</h4>
+    <p>4772450139</p>
+
+</div>
+<div class="item">
+    <span class="material-symbols-outlined">
+mail
+</span>
+<h4>Correo:</h4>
+<p>ur5524054@gmail.com</p>
+</div>
+<div class="item">
+    <span class="material-symbols-outlined">
+location_away
+</span>
+<h4>Dirección:</h4>
+<p>Via Asinaria #309A Col. Villamagna</p>
+</div>
+
+<div class="item">
+    <span class="material-symbols-outlined">
+work
+</span>
+<h4>Ocupación:</h4>
+<p>Estudiante</p>
+</div>
+
+</div>
+<h2 data-aos="fade-up">Hobbies</h2>
+<div class="contenedorItem" data-aos="fade-up">
+    <div class="item">
+        <span class="material-symbols-outlined">
+stadia_controller
+</span>
+<h4>Video juegos</h4>
+    </div>
+    <div class="item">
+        <span class="material-symbols-outlined">
+headphones
+</span>
+<h4>Escuchar musica</h4>
+    </div>
+    <div class="item">
+        <span class="material-symbols-outlined">
+sports_soccer
+</span>
+<h4>Deportes</h4>
+    </div>
+</div>
+
+
+</section>
+
+<section class="contenido" data-aos="fade-up" id="da">
+    <h1>Datos académicos</h1>
+      <h2>Univerisidad </h2>
+<div class="contenedorItem">
+ 
+<div class="item">
+ <span class="material-symbols-outlined">
+school
+</span>
+<h4>UTL</h4>
+</div>
+<div class="item">
+    <span class="material-symbols-outlined">
+book
+</span>
+<h4>Desarrollo de software </h4>
+</div>
+<div class="item">
+    <span class="material-symbols-outlined">
+progress_activity
+</span>
+<h4>4to cuatrimestre </h4>
+</div>
+<div class="item">
+    <span class="material-symbols-outlined">
+star
+</span>
+    <h4>Promedio:</h4>
+    <p>9</p>
+</div>
+<div class="item">
+    <span class="material-symbols-outlined">
+domain
+</span>
+    <h4>Dirección</h4>
+    <p> Blvd. Universidad Tecnológica 225, Universidad Tecnologica, San Carlos la Roncha, 37670 León de los Aldama, Gto.</p>
+</div>
+<div class="item">
+    <span class="material-symbols-outlined">
+date_range
+</span>
+<h4>Inicio/Fin </h4>
+<p>2024-2027</p>
+</div>
+</div>
+
+  <h2>Preparatoria </h2>
+<div class="contenedorItem">
+ 
+<div class="item">
+ <span class="material-symbols-outlined">
+school
+</span>
+<h4>CBTIS 225</h4>
+</div>
+<div class="item">
+    <span class="material-symbols-outlined">
+book
+</span>
+<h4>Tecnico en programación</h4>
+</div>
+<div class="item">
+  <span class="material-symbols-outlined">
+check
+</span>
+<h4>Terminado</h4>
+</div>
+</div>
+
+</div>
+
+</section >
+
+
+<section class="contenido" id="dl">
+<h1>Datos laborales</h1>
+<h2>Trabajos</h2>
+<div class="contenedorItem">
+    <div class="item">
+        <span class="material-symbols-outlined">
+work
+</span>
+        <h4>Empacador</h4>
+    </div>
+    <div class="item">
+        <span class="material-symbols-outlined">
+work
+</span>
+        <h4>Cajero</h4>
+    </div>
+    <div class="item">
+        <span class="material-symbols-outlined">
+work
+</span>
+        <h4>Vendedor</h4>
+    </div>
+</div>
+<br><br>
+<h2>Formulario de contacto</h2>
+ <form action="procesar_formulario.php">
+            <div class="form-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" name="asunto">
+            </div>
+            <div class="form-group">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="submit-button">Enviar Mensaje</button>
+        </form>
+
+</section>
+
+<footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <p>&copy; 2025 Uriel Rios Arias. Todos los derechos reservados.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Política de Privacidad</a> |
+                <a href="#">Términos de Servicio</a> |
+               
+                <a href="#">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>
